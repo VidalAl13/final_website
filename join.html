@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AVVO Gym | Join</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+  <!-- Top navigation -->
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <span class="logo-text">AVVO Gym</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page title -->
+    <section class="join-header">
+      <div class="container">
+        <h1>Join AVVO Gym</h1>
+        <p>
+          Fill out the registration form below and our team will contact you to finalize your membership.
+        </p>
+      </div>
+    </section>
+
+    <!-- Form + Why Join layout -->
+    <section>
+      <div class="container join-layout">
+        <!-- LEFT: FORM SECTION -->
+        <article class="join-form-card">
+          <h2 class="form-title">Form Section</h2>
+
+          <!-- Error + success messages -->
+          <div id="formErrors"></div>
+          <div id="formSuccess"></div>
+
+          <form id="joinForm" novalidate>
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Your full name" />
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="text" id="phone" name="phone" placeholder="10-digit phone number" />
+            </div>
+
+            <!-- Age -->
+            <div class="form-group">
+              <label for="age">Age</label>
+              <input type="number" id="age" name="age" placeholder="Your age" />
+            </div>
+
+            <!-- Membership Type (select menu) -->
+            <div class="form-group">
+              <label for="membershipType">Membership Type</label>
+              <select id="membershipType" name="membershipType">
+                <option value="">Select a membership</option>
+                <option value="Essential">Essential</option>
+                <option value="Coaching+">Coaching+</option>
+                <option value="Premium 24/7">Premium 24/7</option>
+              </select>
+            </div>
+
+            <!--drop-down -->
+            <div class="form-group">
+              <label for="goal">What’s Your Goal?</label>
+              <select id="goal" name="goal">
+                <option value="">Choose one</option>
+                <option value="Build strength">Build strength</option>
+                <option value="Lose weight">Lose weight</option>
+                <option value="Improve endurance">Improve endurance</option>
+                <option value="General fitness">General fitness</option>
+              </select>
+            </div>
+
+            <!-- Fitness Goals / Message  -->
+            <div class="form-group">
+              <label for="message">Message / Fitness Goals</label>
+              <textarea id="message" name="message"
+                placeholder="Tell us about your fitness background, schedule, or any injuries.">
+              </textarea>
+            </div>
+
+            <!-- Extra field 1: Preferred Start Date -->
+            <div class="form-group">
+              <label for="startDate">Preferred Start Date</label>
+              <input type="date" id="startDate" name="startDate" />
+            </div>
+
+            <!-- Extra field 2: Preferred Contact Method -->
+            <div class="form-group">
+              <label for="contactMethod">Preferred Contact Method</label>
+              <select id="contactMethod" name="contactMethod">
+                <option value="">Select one</option>
+                <option value="Phone call">Phone call</option>
+                <option value="Text message">Text message</option>
+                <option value="Email">Email</option>
+              </select>
+            </div>
+
+            <!-- Submit button -->
+            <div class="join-submit-row">
+              <button type="submit" class="join-submit-btn">Submit</button>
+            </div>
+          </form>
+        </article>
+
+        <!-- RIGHT: WHY JOIN SECTION -->
+        <aside class="join-info-card">
+          <h2>Why Join?</h2>
+          <ul>
+            <li>Personalized training plans</li>
+            <li>Flexible programs that fit your schedule</li>
+            <li>Nutrition coaching and healthy habit support</li>
+          </ul>
+          <p class="join-info-text">
+            AVVO Gym combines expert coaching with a welcoming environment so you never feel lost,
+            no matter where you’re starting from.
+          </p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>&#169;<span id="year"></span> AVVO | AVVOQ&A@gmail.com | Instagram: @AVVOGym | Facebook:AVVO's GYM</span>
+    </div>
+  </footer>
+
+</body>
+</html>

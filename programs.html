@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AVVO Gym | Training Programs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+  <!-- Top navigation -->
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <span class="logo-text">AVVO Gym</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="programs.html">Programs</a>
+        <a href="join.html">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page heading -->
+    <section class="programs-header">
+      <div class="container">
+        <h1>Our Training Programs</h1>
+        <p>
+          Whether you’re brand new to fitness or ready to level up, AVVO Gym has a program
+          that fits your goals and schedule.
+        </p>
+      </div>
+    </section>
+
+    <!-- Program cards -->
+    <section class="programs">
+      <div class="container">
+        <!-- Strength Training -->
+        <article class="program-card">
+  <div class="program-image">
+    <img src="image5.jpg" alt="Strength training at AVVO Gym">
+  </div>
+  <div class="program-content">
+    <h2>Strength Training</h2>
+    <p>Build a strong foundation with guided barbell and dumbbell work focused on safe form,
+      progressive overload, and total-body strength.
+    </p>
+    <button class="program-btn">Learn more</button>
+  </div>
+</article>
+
+        <!-- HIIT & Cardio -->
+        <article class="program-card">
+  <div class="program-image">
+    <img src="image6.jpg" alt="HIIT and cardio class at AVVO Gym">
+  </div>
+    <div class="program-content">
+      <h2>HIIT Training &amp; Cardio</h2>
+        <p>
+              High-intensity intervals using rowers, bikes, sleds, and bodyweight circuits to boost
+              conditioning, improve stamina, and burn calories.
+         </p>
+          <button class="program-btn">Learn more</button>
+          </div>
+        </article>
+
+        <!-- Weight Loss Program -->
+        <article class="program-card">
+  <div class="program-image">
+    <img src="image7.jpg" alt="Weight loss training session at AVVO Gym">
+  </div>
+          <div class="program-content">
+            <h2>Weight Loss Program</h2>
+            <p>
+              A structured blend of strength, cardio, and nutrition habits designed to help
+              you lose weight safely and maintain results.
+            </p>
+            <button class="program-btn">Learn more</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CREATIVE / INTERACTIVE SECTION -->
+    <section class="creative-section">
+      <div class="container">
+        <h2>Workout of the Day Generator</h2>
+        <p class="creative-text">
+          Choose a focus and let AVVO Gym suggest a sample workout that matches our training programs.
+        </p>
+
+        <form id="wodForm" class="wod-form">
+          <label for="wodFocus">Choose your focus:</label>
+          <select id="wodFocus" name="wodFocus">
+            <option value="any">Any</option>
+            <option value="strength">Strength</option>
+            <option value="hiit">HIIT &amp; Cardio</option>
+            <option value="weightloss">Weight Loss</option>
+          </select>
+          <button type="button" class="wod-btn" id="wodBtn">Generate Workout</button>
+        </form>
+
+        <div id="wodResult" class="wod-result">
+          <h3 class="wod-heading">Today’s Suggested Workout</h3>
+          <p class="wod-name">Click “Generate Workout” to get started.</p>
+          <ul class="wod-details"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>&#169;<span id="year"></span> AVVO | AVVOQ&A@gmail.com | Instagram: @AVVOGym | Facebook:AVVO's GYM</span>
+    </div>
+  </footer>
+
+</body>
+</html>
